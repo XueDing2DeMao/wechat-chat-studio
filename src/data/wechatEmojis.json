@@ -1,0 +1,592 @@
+[
+  {
+    "code": "[微笑]",
+    "en": "expression_1",
+    "file": "/wechat-assets/emojis/expression_1.png"
+  },
+  {
+    "code": "[撇嘴]",
+    "en": "expression_2",
+    "file": "/wechat-assets/emojis/expression_2.png"
+  },
+  {
+    "code": "[色]",
+    "en": "expression_3",
+    "file": "/wechat-assets/emojis/expression_3.png"
+  },
+  {
+    "code": "[发呆]",
+    "en": "expression_4",
+    "file": "/wechat-assets/emojis/expression_4.png"
+  },
+  {
+    "code": "[得意]",
+    "en": "expression_5",
+    "file": "/wechat-assets/emojis/expression_5.png"
+  },
+  {
+    "code": "[流泪]",
+    "en": "expression_6",
+    "file": "/wechat-assets/emojis/expression_6.png"
+  },
+  {
+    "code": "[害羞]",
+    "en": "expression_7",
+    "file": "/wechat-assets/emojis/expression_7.png"
+  },
+  {
+    "code": "[闭嘴]",
+    "en": "expression_8",
+    "file": "/wechat-assets/emojis/expression_8.png"
+  },
+  {
+    "code": "[睡]",
+    "en": "expression_9",
+    "file": "/wechat-assets/emojis/expression_9.png"
+  },
+  {
+    "code": "[大哭]",
+    "en": "expression_10",
+    "file": "/wechat-assets/emojis/expression_10.png"
+  },
+  {
+    "code": "[尴尬]",
+    "en": "expression_11",
+    "file": "/wechat-assets/emojis/expression_11.png"
+  },
+  {
+    "code": "[发怒]",
+    "en": "expression_12",
+    "file": "/wechat-assets/emojis/expression_12.png"
+  },
+  {
+    "code": "[调皮]",
+    "en": "expression_13",
+    "file": "/wechat-assets/emojis/expression_13.png"
+  },
+  {
+    "code": "[呲牙]",
+    "en": "expression_14",
+    "file": "/wechat-assets/emojis/expression_14.png"
+  },
+  {
+    "code": "[惊讶]",
+    "en": "expression_15",
+    "file": "/wechat-assets/emojis/expression_15.png"
+  },
+  {
+    "code": "[难过]",
+    "en": "expression_16",
+    "file": "/wechat-assets/emojis/expression_16.png"
+  },
+  {
+    "code": "[抓狂]",
+    "en": "expression_18",
+    "file": "/wechat-assets/emojis/expression_18.png"
+  },
+  {
+    "code": "[吐]",
+    "en": "expression_19",
+    "file": "/wechat-assets/emojis/expression_19.png"
+  },
+  {
+    "code": "[偷笑]",
+    "en": "expression_20",
+    "file": "/wechat-assets/emojis/expression_20.png"
+  },
+  {
+    "code": "[愉快]",
+    "en": "expression_21",
+    "file": "/wechat-assets/emojis/expression_21.png"
+  },
+  {
+    "code": "[白眼]",
+    "en": "expression_22",
+    "file": "/wechat-assets/emojis/expression_22.png"
+  },
+  {
+    "code": "[傲慢]",
+    "en": "expression_23",
+    "file": "/wechat-assets/emojis/expression_23.png"
+  },
+  {
+    "code": "[困]",
+    "en": "expression_25",
+    "file": "/wechat-assets/emojis/expression_25.png"
+  },
+  {
+    "code": "[惊恐]",
+    "en": "expression_26",
+    "file": "/wechat-assets/emojis/expression_26.png"
+  },
+  {
+    "code": "[憨笑]",
+    "en": "expression_28",
+    "file": "/wechat-assets/emojis/expression_28.png"
+  },
+  {
+    "code": "[悠闲]",
+    "en": "expression_29",
+    "file": "/wechat-assets/emojis/expression_29.png"
+  },
+  {
+    "code": "[咒骂]",
+    "en": "expression_30",
+    "file": "/wechat-assets/emojis/expression_30.png"
+  },
+  {
+    "code": "[疑问]",
+    "en": "expression_31",
+    "file": "/wechat-assets/emojis/expression_31.png"
+  },
+  {
+    "code": "[嘘]",
+    "en": "expression_32",
+    "file": "/wechat-assets/emojis/expression_32.png"
+  },
+  {
+    "code": "[晕]",
+    "en": "expression_33",
+    "file": "/wechat-assets/emojis/expression_33.png"
+  },
+  {
+    "code": "[衰]",
+    "en": "expression_35",
+    "file": "/wechat-assets/emojis/expression_35.png"
+  },
+  {
+    "code": "[骷髅]",
+    "en": "expression_36",
+    "file": "/wechat-assets/emojis/expression_36.png"
+  },
+  {
+    "code": "[敲打]",
+    "en": "expression_37",
+    "file": "/wechat-assets/emojis/expression_37.png"
+  },
+  {
+    "code": "[再见]",
+    "en": "expression_38",
+    "file": "/wechat-assets/emojis/expression_38.png"
+  },
+  {
+    "code": "[擦汗]",
+    "en": "expression_39",
+    "file": "/wechat-assets/emojis/expression_39.png"
+  },
+  {
+    "code": "[抠鼻]",
+    "en": "expression_40",
+    "file": "/wechat-assets/emojis/expression_40.png"
+  },
+  {
+    "code": "[鼓掌]",
+    "en": "expression_41",
+    "file": "/wechat-assets/emojis/expression_41.png"
+  },
+  {
+    "code": "[坏笑]",
+    "en": "expression_43",
+    "file": "/wechat-assets/emojis/expression_43.png"
+  },
+  {
+    "code": "[右哼哼]",
+    "en": "expression_45",
+    "file": "/wechat-assets/emojis/expression_45.png"
+  },
+  {
+    "code": "[鄙视]",
+    "en": "expression_46",
+    "file": "/wechat-assets/emojis/expression_46.png"
+  },
+  {
+    "code": "[委屈]",
+    "en": "expression_47",
+    "file": "/wechat-assets/emojis/expression_47.png"
+  },
+  {
+    "code": "[快哭了]",
+    "en": "expression_48",
+    "file": "/wechat-assets/emojis/expression_48.png"
+  },
+  {
+    "code": "[阴险]",
+    "en": "expression_49",
+    "file": "/wechat-assets/emojis/expression_49.png"
+  },
+  {
+    "code": "[亲亲]",
+    "en": "expression_50",
+    "file": "/wechat-assets/emojis/expression_50.png"
+  },
+  {
+    "code": "[可怜]",
+    "en": "expression_52",
+    "file": "/wechat-assets/emojis/expression_52.png"
+  },
+  {
+    "code": "[菜刀]",
+    "en": "expression_54",
+    "file": "/wechat-assets/emojis/expression_54.png"
+  },
+  {
+    "code": "[西瓜]",
+    "en": "expression_55",
+    "file": "/wechat-assets/emojis/expression_55.png"
+  },
+  {
+    "code": "[啤酒]",
+    "en": "expression_56",
+    "file": "/wechat-assets/emojis/expression_56.png"
+  },
+  {
+    "code": "[咖啡]",
+    "en": "expression_60",
+    "file": "/wechat-assets/emojis/expression_60.png"
+  },
+  {
+    "code": "[猪头]",
+    "en": "expression_62",
+    "file": "/wechat-assets/emojis/expression_62.png"
+  },
+  {
+    "code": "[玫瑰]",
+    "en": "expression_63",
+    "file": "/wechat-assets/emojis/expression_63.png"
+  },
+  {
+    "code": "[凋谢]",
+    "en": "expression_64",
+    "file": "/wechat-assets/emojis/expression_64.png"
+  },
+  {
+    "code": "[嘴唇]",
+    "en": "expression_65",
+    "file": "/wechat-assets/emojis/expression_65.png"
+  },
+  {
+    "code": "[爱心]",
+    "en": "expression_66",
+    "file": "/wechat-assets/emojis/expression_66.png"
+  },
+  {
+    "code": "[心碎]",
+    "en": "expression_67",
+    "file": "/wechat-assets/emojis/expression_67.png"
+  },
+  {
+    "code": "[蛋糕]",
+    "en": "expression_68",
+    "file": "/wechat-assets/emojis/expression_68.png"
+  },
+  {
+    "code": "[炸弹]",
+    "en": "expression_70",
+    "file": "/wechat-assets/emojis/expression_70.png"
+  },
+  {
+    "code": "[便便]",
+    "en": "expression_74",
+    "file": "/wechat-assets/emojis/expression_74.png"
+  },
+  {
+    "code": "[月亮]",
+    "en": "expression_75",
+    "file": "/wechat-assets/emojis/expression_75.png"
+  },
+  {
+    "code": "[太阳]",
+    "en": "expression_76",
+    "file": "/wechat-assets/emojis/expression_76.png"
+  },
+  {
+    "code": "[拥抱]",
+    "en": "expression_78",
+    "file": "/wechat-assets/emojis/expression_78.png"
+  },
+  {
+    "code": "[强]",
+    "en": "expression_79",
+    "file": "/wechat-assets/emojis/expression_79.png"
+  },
+  {
+    "code": "[弱]",
+    "en": "expression_80",
+    "file": "/wechat-assets/emojis/expression_80.png"
+  },
+  {
+    "code": "[握手]",
+    "en": "expression_81",
+    "file": "/wechat-assets/emojis/expression_81.png"
+  },
+  {
+    "code": "[胜利]",
+    "en": "expression_82",
+    "file": "/wechat-assets/emojis/expression_82.png"
+  },
+  {
+    "code": "[抱拳]",
+    "en": "expression_83",
+    "file": "/wechat-assets/emojis/expression_83.png"
+  },
+  {
+    "code": "[勾引]",
+    "en": "expression_84",
+    "file": "/wechat-assets/emojis/expression_84.png"
+  },
+  {
+    "code": "[拳头]",
+    "en": "expression_85",
+    "file": "/wechat-assets/emojis/expression_85.png"
+  },
+  {
+    "code": "[OK]",
+    "en": "expression_89",
+    "file": "/wechat-assets/emojis/expression_89.png"
+  },
+  {
+    "code": "[跳跳]",
+    "en": "expression_92",
+    "file": "/wechat-assets/emojis/expression_92.png"
+  },
+  {
+    "code": "[发抖]",
+    "en": "expression_93",
+    "file": "/wechat-assets/emojis/expression_93.png"
+  },
+  {
+    "code": "[怄火]",
+    "en": "expression_94",
+    "file": "/wechat-assets/emojis/expression_94.png"
+  },
+  {
+    "code": "[转圈]",
+    "en": "expression_95",
+    "file": "/wechat-assets/emojis/expression_95.png"
+  },
+  {
+    "code": "[奸笑]",
+    "en": "[Smirk]",
+    "file": "/wechat-assets/emojis/2_02.png"
+  },
+  {
+    "code": "[嘿哈]",
+    "en": "[Hey]",
+    "file": "/wechat-assets/emojis/2_04.png"
+  },
+  {
+    "code": "[捂脸]",
+    "en": "[Facepalm]",
+    "file": "/wechat-assets/emojis/2_05.png"
+  },
+  {
+    "code": "[机智]",
+    "en": "[Smart]",
+    "file": "/wechat-assets/emojis/2_06.png"
+  },
+  {
+    "code": "[茶]",
+    "en": "[Tea]",
+    "file": "/wechat-assets/emojis/2_07.png"
+  },
+  {
+    "code": "[红包]",
+    "en": "[Packet]",
+    "file": "/wechat-assets/emojis/2_09.png"
+  },
+  {
+    "code": "[蜡烛]",
+    "en": "[Candle]",
+    "file": "/wechat-assets/emojis/2_10.png"
+  },
+  {
+    "code": "[耶]",
+    "en": "[Yeah!]",
+    "file": "/wechat-assets/emojis/2_11.png"
+  },
+  {
+    "code": "[皱眉]",
+    "en": "[Concerned]",
+    "file": "/wechat-assets/emojis/2_12.png"
+  },
+  {
+    "code": "[囧]",
+    "en": "[Blush]",
+    "file": "/wechat-assets/emojis/smiley_17b.png"
+  },
+  {
+    "code": "[抱拳]",
+    "en": "[Salute]",
+    "file": "/wechat-assets/emojis/smiley_83b.png"
+  },
+  {
+    "code": "[鸡]",
+    "en": "[Chick]",
+    "file": "/wechat-assets/emojis/2_14.png"
+  },
+  {
+    "code": "[福]",
+    "en": "[Blessing]",
+    "file": "/wechat-assets/emojis/2_15.png"
+  },
+  {
+    "code": "[再见]",
+    "en": "[Bye]",
+    "file": "/wechat-assets/emojis/smiley_39b.png"
+  },
+  {
+    "code": "[發]",
+    "en": "[Rich]",
+    "file": "/wechat-assets/emojis/2_16.png"
+  },
+  {
+    "code": "[小狗]",
+    "en": "[Pup]",
+    "file": "/wechat-assets/emojis/2_17.png"
+  },
+  {
+    "code": "[吃瓜]",
+    "en": "[Onlooker]",
+    "file": "/wechat-assets/emojis/Watermelon.png"
+  },
+  {
+    "code": "[加油]",
+    "en": "[GoForIt]",
+    "file": "/wechat-assets/emojis/Addoil.png"
+  },
+  {
+    "code": "[汗]",
+    "en": "[Sweats]",
+    "file": "/wechat-assets/emojis/Sweat.png"
+  },
+  {
+    "code": "[天啊]",
+    "en": "[OMG]",
+    "file": "/wechat-assets/emojis/Shocked.png"
+  },
+  {
+    "code": "[Emm]",
+    "en": "[Emm]",
+    "file": "/wechat-assets/emojis/Cold.png"
+  },
+  {
+    "code": "[社会社会]",
+    "en": "[Respect]",
+    "file": "/wechat-assets/emojis/Social.png"
+  },
+  {
+    "code": "[旺柴]",
+    "en": "[Doge]",
+    "file": "/wechat-assets/emojis/Yellowdog.png"
+  },
+  {
+    "code": "[好的]",
+    "en": "[NoProb]",
+    "file": "/wechat-assets/emojis/NoProb.png"
+  },
+  {
+    "code": "[打脸]",
+    "en": "[MyBad]",
+    "file": "/wechat-assets/emojis/Slap.png"
+  },
+  {
+    "code": "[哇]",
+    "en": "[Wow]",
+    "file": "/wechat-assets/emojis/Wow.png"
+  },
+  {
+    "code": "[加油加油]",
+    "en": "[KeepFighting]",
+    "file": "/wechat-assets/emojis/KeepFighting.png"
+  },
+  {
+    "code": "[翻白眼]",
+    "en": "[Boring]",
+    "file": "/wechat-assets/emojis/Boring.png"
+  },
+  {
+    "code": "[666]",
+    "en": "[Awesome]",
+    "file": "/wechat-assets/emojis/666.png"
+  },
+  {
+    "code": "[让我看看]",
+    "en": "[LetMeSee]",
+    "file": "/wechat-assets/emojis/LetMeSee.png"
+  },
+  {
+    "code": "[叹气]",
+    "en": "[Sigh]",
+    "file": "/wechat-assets/emojis/Sigh.png"
+  },
+  {
+    "code": "[苦涩]",
+    "en": "[Hurt]",
+    "file": "/wechat-assets/emojis/Hurt.png"
+  },
+  {
+    "code": "[裂开]",
+    "en": "[Broken]",
+    "file": "/wechat-assets/emojis/Broken.png"
+  },
+  {
+    "code": "[脸红]",
+    "en": "[Flushed]",
+    "file": "/wechat-assets/emojis/Flushed.png"
+  },
+  {
+    "code": "[笑脸]",
+    "en": "[Happy]",
+    "file": "/wechat-assets/emojis/Happy.png"
+  },
+  {
+    "code": "[破涕为笑]",
+    "en": "[Lol]",
+    "file": "/wechat-assets/emojis/Lol.png"
+  },
+  {
+    "code": "[烟花]",
+    "en": "[Fireworks]",
+    "file": "/wechat-assets/emojis/Fireworks.png"
+  },
+  {
+    "code": "[礼物]",
+    "en": "[Gift]",
+    "file": "/wechat-assets/emojis/Gift.png"
+  },
+  {
+    "code": "[庆祝]",
+    "en": "[Party]",
+    "file": "/wechat-assets/emojis/Party.png"
+  },
+  {
+    "code": "[恐惧]",
+    "en": "[Terror]",
+    "file": "/wechat-assets/emojis/Terror.png"
+  },
+  {
+    "code": "[无语]",
+    "en": "[Duh]",
+    "file": "/wechat-assets/emojis/Duh.png"
+  },
+  {
+    "code": "[失望]",
+    "en": "[Let Down]",
+    "file": "/wechat-assets/emojis/Let_Down.png"
+  },
+  {
+    "code": "[生病]",
+    "en": "[Sick]",
+    "file": "/wechat-assets/emojis/Sick.png"
+  },
+  {
+    "code": "[合十]",
+    "en": "[Worship]",
+    "file": "/wechat-assets/emojis/Worship.png"
+  },
+  {
+    "code": "[爆竹]",
+    "en": "[Firecracker]",
+    "file": "/wechat-assets/emojis/Firecracker.png"
+  }
+]
